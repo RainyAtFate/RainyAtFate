@@ -11,4 +11,4 @@ I'm a computer science student who enjoys building PCs, exploring operating syst
 
 ### 🎮 Things I enjoy
 
-Gaming · building computers · experimenting with software
+Gaming · building computers · experimenting with software ·  AI
